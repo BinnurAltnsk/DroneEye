@@ -1,0 +1,15 @@
+
+# Backend (Sunucu & Drone Simülatörü)
+cd droneeye-web/backend
+Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass
+.\venv\Scripts\Activate.ps1
+pip install -r requirements.txt
+uvicorn app.main:app --reload
+
+# Frontend (Web Sayfası)
+cd droneeye-web/frontend
+npm.cmd run dev
+
+#Mobil Uygulama
+cd droneeye-mobile
+npx.cmd expo start
